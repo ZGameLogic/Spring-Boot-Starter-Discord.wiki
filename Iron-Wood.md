@@ -63,12 +63,32 @@ In the checkbox group you can add checkbox child elements.
 `<checkbox ... />`
 | attribute   | type    | default | required |
 | ----------- | ------- | ------- | -------- |
-| label          | String  |         | yes      |
+| label       | String  |         | yes      |
 | value       | String  |         | yes      |
+| description | String  |         |          |
+| checked     | boolean | false   |          |
 
 
 ### Radio Group element
 Used to add a group of radio buttons to the modal.
+`<radio-group ... />`
+| attribute   | type    | default | required |
+| ----------- | ------- | ------- | -------- |
+| id          | String  |         | yes      |
+| label       | String  |         | yes      |
+| label-desc  | String  |         |          |
+| required    | boolean | true    |          |
+
+In the radio group you can add checkbox child elements.
+
+`<radio ... />`
+| attribute   | type    | default | required |
+| ----------- | ------- | ------- | -------- |
+| label       | String  |         | yes      |
+| value       | String  |         | yes      |
+| description | String  |         |          |
+| default     | boolean | false   |          |
+
 ### Select element
 Used to add a string select menu to the modal.
 ### Entity Select element
