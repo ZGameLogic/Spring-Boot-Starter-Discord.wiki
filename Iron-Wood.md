@@ -12,23 +12,44 @@ This modal template generates this modal in discord:
 
 <img width="481" height="410" alt="image" src="https://github.com/user-attachments/assets/cffc132b-f500-4116-b200-506da3b22c07" />
 
-### Modal Element
+### Modal element
 | attribute | type   | default | required |
 | --------- | ------ | ------- | -------- |
 | id        | String |         | yes      |
 | title     | String |         | yes      |
 
-### Input Element
-| attribute  | type    | default | required |
-| ---------- | ------- | ------- | -------- |
-| id         | String  |         | yes      |
-| label      | String  |         | yes      |
-| label-desc | String  |         |          |
-| style      | String  | short   |          |
-| required   | boolean | true    |          |
-| min-length | int     | -1      |          |
-| max-length | int     | -1      |          |
+The following elements are children to the Modal element
 
+### Input element
+Used to make an input element for a modal.
+| attribute   | type    | default | required |
+| ----------- | ------- | ------- | -------- |
+| id          | String  |         | yes      |
+| label       | String  |         | yes      |
+| label-desc  | String  |         |          |
+| style       | String  | short   |          |
+| required    | boolean | true    |          |
+| min-length  | int     | -1      |          |
+| max-length  | int     | -1      |          |
+| value       | String  |         |          |
+| placeholder | String  |         |          |
+
+### Display element
+Used to add text to the modal.
+| attribute   | type    | default | required |
+| ----------- | ------- | ------- | -------- |
+| text        | String  |         | yes      |
+
+### Checkbox Group element
+Used to add a group of check boxes to the modal.
+### Radio Group element
+Used to add a group of radio buttons to the modal.
+### Select element
+Used to add a string select menu to the modal.
+### Entity Select element
+Used to add an entity select menu to the modal.
+### File Upload element
+coming soon
 
 # Embeds
 # Polls
