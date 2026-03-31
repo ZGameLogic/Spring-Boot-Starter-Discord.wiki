@@ -13,6 +13,7 @@ This modal template generates this modal in discord:
 <img width="481" height="410" alt="image" src="https://github.com/user-attachments/assets/cffc132b-f500-4116-b200-506da3b22c07" />
 
 ### Modal element
+`<modal ... />`
 | attribute | type   | default | required |
 | --------- | ------ | ------- | -------- |
 | id        | String |         | yes      |
@@ -22,6 +23,8 @@ The following elements are children to the Modal element
 
 ### Input element
 Used to make an input element for a modal.
+
+`<input ... />`
 | attribute   | type    | default | required |
 | ----------- | ------- | ------- | -------- |
 | id          | String  |         | yes      |
@@ -36,12 +39,34 @@ Used to make an input element for a modal.
 
 ### Display element
 Used to add text to the modal.
+
+`<display ... />`
 | attribute   | type    | default | required |
 | ----------- | ------- | ------- | -------- |
 | text        | String  |         | yes      |
 
 ### Checkbox Group element
 Used to add a group of check boxes to the modal.
+
+`<checkbox-group ... />`
+| attribute   | type    | default | required |
+| ----------- | ------- | ------- | -------- |
+| id          | String  |         | yes      |
+| label       | String  |         | yes      |
+| label-desc  | String  |         |          |
+| required    | boolean | true    |          |
+| min         | int     | -1      |          |
+| max         | int     | -1      |          |
+
+In the checkbox group you can add checkbox child elements.
+
+`<checkbox ... />`
+| attribute   | type    | default | required |
+| ----------- | ------- | ------- | -------- |
+| label          | String  |         | yes      |
+| value       | String  |         | yes      |
+
+
 ### Radio Group element
 Used to add a group of radio buttons to the modal.
 ### Select element
