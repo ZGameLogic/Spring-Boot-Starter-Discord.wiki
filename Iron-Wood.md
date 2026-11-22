@@ -38,12 +38,9 @@ Used to make an input element for a modal.
 | placeholder | String  |         |          |
 
 ### Display element
-Used to add text to the modal.
+Used to add text to a modal. In the current modal schema, this element has no attributes.
 
-`<display ... />`
-| attribute   | type    | default | required |
-| ----------- | ------- | ------- | -------- |
-| text        | String  |         | yes      |
+`<display />`
 
 ### Checkbox Group element
 Used to add a group of check boxes to the modal.
@@ -91,10 +88,41 @@ In the radio group you can add checkbox child elements.
 
 ### Select element
 Used to add a string select menu to the modal.
+
+`<select ... />`
+| attribute | type | default | required |
+| --------- | ---- | ------- | -------- |
+| id | String | | yes |
+| label | String | | yes |
+| placeholder | String | | |
+| required | boolean | | |
+| min | int | | |
+| max | int | | |
+
+Add one or more `<option ... />` children:
+
+| attribute | type | default | required |
+| --------- | ---- | ------- | -------- |
+| label | String | | yes |
+| label-desc | String | | |
+| value | String | | yes |
+| description | String | | |
+
 ### Entity Select element
 Used to add an entity select menu to the modal.
-### File Upload element
-coming soon
+
+`<entity-select ... />`
+| attribute | type | default | required |
+| --------- | ---- | ------- | -------- |
+| id | String | | yes |
+| label | String | | yes |
+| label-desc | String | | |
+| targets | String list | | yes |
+| required | boolean | | |
+| min | int | | |
+| max | int | | |
+
+Valid target values are `role`, `user`, and `channel`; combine multiple values in the `targets` attribute with whitespace.
 
 # Embeds
 # Polls
